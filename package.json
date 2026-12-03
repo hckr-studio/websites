@@ -8,7 +8,7 @@
   "license": "EUPL-1.2",
   "private": true,
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "wrangler": "4.170.0"
   },
   "resolutions": {
