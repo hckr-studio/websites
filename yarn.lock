@@ -269,10 +269,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-types@npm:5.20261202.1":
-  version: 5.20261202.1
-  resolution: "@cloudflare/workers-types@npm:5.20261202.1"
-  checksum: 10/e256af56e57837ab91b60a85efdc4dead18f4fe8523ed29f0a11760a22dee4d94246697f0003d1868b905e630b2008784c6bac9daf75bd8b7839ed159ab89d62
+"@cloudflare/workers-types@npm:5.20261203.1":
+  version: 5.20261203.1
+  resolution: "@cloudflare/workers-types@npm:5.20261203.1"
+  checksum: 10/d2a83cc1a7ac3983facae39561697ca2dfcd78f07174a1fbca0fc092e72662bb49eed2a82b8ca2e093c5495e736746c4be8cb07fdb8d2299ee2e6839ec68b022
   languageName: node
   linkType: hard
 
@@ -1317,7 +1317,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@hckr-studio/hckr-party-web@workspace:hckr.party"
   dependencies:
-    "@cloudflare/workers-types": "npm:5.20261202.1"
+    "@cloudflare/workers-types": "npm:5.20261203.1"
     "@hckr_/blendid": "npm:9.9.3"
     open-props: "npm:1.7.23"
     postcss-jit-props: "npm:1.0.16"
@@ -1329,7 +1329,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@hckr-studio/hckr-space-web@workspace:hckr.space"
   dependencies:
-    "@cloudflare/workers-types": "npm:5.20261202.1"
+    "@cloudflare/workers-types": "npm:5.20261203.1"
     "@hckr_/blendid": "npm:9.9.3"
     open-props: "npm:1.7.23"
     postcss-jit-props: "npm:1.0.16"
@@ -1341,7 +1341,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@hckr-studio/hckr-studio-web@workspace:hckr.studio"
   dependencies:
-    "@cloudflare/workers-types": "npm:5.20261202.1"
+    "@cloudflare/workers-types": "npm:5.20261203.1"
     "@hckr_/blendid": "npm:9.9.3"
     "@hckr_/cloudflare-pages-plugin-rollbar": "npm:1.1.4"
     open-props: "npm:1.7.23"
@@ -1354,7 +1354,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@hckr-studio/hckr-tv-web@workspace:hckr.tv"
   dependencies:
-    "@cloudflare/workers-types": "npm:5.20261202.1"
+    "@cloudflare/workers-types": "npm:5.20261203.1"
     "@hckr_/blendid": "npm:9.9.3"
     "@hckr_/cloudflare-pages-plugin-rollbar": "npm:1.1.4"
     "@thi.ng/atom": "npm:5.3.70"
