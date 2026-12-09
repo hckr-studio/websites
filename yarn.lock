@@ -1358,7 +1358,7 @@ __metadata:
     "@hckr_/blendid": "npm:9.9.3"
     "@hckr_/cloudflare-pages-plugin-rollbar": "npm:1.1.4"
     "@thi.ng/atom": "npm:5.3.70"
-    "@types/audioworklet": "npm:0.0.100"
+    "@types/audioworklet": "npm:0.0.103"
     esbuild-plugin-wasm: "npm:1.1.0"
     linkedom: "npm:0.18.15"
     lit-html: "npm:3.3.3"
@@ -2973,10 +2973,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/audioworklet@npm:0.0.100":
-  version: 0.0.100
-  resolution: "@types/audioworklet@npm:0.0.100"
-  checksum: 10/c876f026ab33d102f4f64597b55c9a45b3678ccd5fbb69e248f819f2ee9686948e8c2e76e3c19af508cc6abb1782dc35388192c3f3e68f164a6141aa94f424b5
+"@types/audioworklet@npm:0.0.103":
+  version: 0.0.103
+  resolution: "@types/audioworklet@npm:0.0.103"
+  checksum: 10/510bdd83f85e4defc94dd74cc539dc4cc046b542cc7954dd072f0de7bfac1f49a9653fcf42f1089c6a6243a60655df68c430da64ecd9b6376b6bc673067ed1c2
   languageName: node
   linkType: hard
 
