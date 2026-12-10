@@ -9,7 +9,7 @@
   "private": true,
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
-    "wrangler": "4.172.1"
+    "wrangler": "4.173.1"
   },
   "resolutions": {
     "esbuild": "0.28.2"
