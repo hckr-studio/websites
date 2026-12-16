@@ -1364,7 +1364,7 @@ __metadata:
     "@cloudflare/workers-types": "npm:5.20261214.1"
     "@hckr_/blendid": "npm:9.9.3"
     "@hckr_/cloudflare-pages-plugin-rollbar": "npm:1.1.4"
-    "@thi.ng/atom": "npm:5.3.70"
+    "@thi.ng/atom": "npm:5.3.72"
     "@types/audioworklet": "npm:0.0.100"
     esbuild-plugin-wasm: "npm:1.1.0"
     linkedom: "npm:0.18.15"
@@ -2904,54 +2904,54 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/api@npm:^8.12.28":
-  version: 8.12.28
-  resolution: "@thi.ng/api@npm:8.12.28"
-  checksum: 10/d68ed99d899bf91687700c0ce8abd6d6d54be49a781696e7828fee0f48b3e144ba3fbb7ec8c153f185c9eb6c22887fdad0beb89d0ecaf400316afad3e9a6240c
+"@thi.ng/api@npm:^8.12.29":
+  version: 8.12.29
+  resolution: "@thi.ng/api@npm:8.12.29"
+  checksum: 10/4d8f597855c126bc3b59066492da43c9a6e299057ab98c6f0de05f38dbf04eb4b1294637eced45b8434d1a0926ade4a0a56fbc92366328c3884ad2e88c3e8823
   languageName: node
   linkType: hard
 
-"@thi.ng/atom@npm:5.3.70":
-  version: 5.3.70
-  resolution: "@thi.ng/atom@npm:5.3.70"
+"@thi.ng/atom@npm:5.3.72":
+  version: 5.3.72
+  resolution: "@thi.ng/atom@npm:5.3.72"
   dependencies:
-    "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/equiv": "npm:^2.1.117"
-    "@thi.ng/errors": "npm:^2.6.17"
-    "@thi.ng/paths": "npm:^5.2.48"
-  checksum: 10/ea9489f184a3a92651741b34b6a014bd846149243f31d12530dc539caeff53c866f227734a205865788eba0a4b18d1be073b17101b9866fb11851ffc62a5131a
+    "@thi.ng/api": "npm:^8.12.29"
+    "@thi.ng/equiv": "npm:^2.1.118"
+    "@thi.ng/errors": "npm:^2.6.19"
+    "@thi.ng/paths": "npm:^5.2.51"
+  checksum: 10/019a80ee9b0474ef7b45cbfc6b1a8379288f5294df2223c80c8be277daa91a449a9e8f1a531d550914954f2351272f6647a29da4a8b50adea588be7060042e31
   languageName: node
   linkType: hard
 
-"@thi.ng/checks@npm:^3.11.1":
-  version: 3.11.1
-  resolution: "@thi.ng/checks@npm:3.11.1"
-  checksum: 10/63b170c85adf3e27d580f17ab28a87a2e809ad2a5284b737a13bb98b2653bf224f199154810a3611daaad9eeb9ed19c822504a42320632c0137b51d76ea1e8e2
+"@thi.ng/checks@npm:^3.11.3":
+  version: 3.11.3
+  resolution: "@thi.ng/checks@npm:3.11.3"
+  checksum: 10/934731e3d19a4059dc4f8c8523d3b205b5263cbdcff340add6e9fabc9f08e0f62f31e9b6463aa76cde2c1ec95e5dc92a61dea81de63816d4914d312f38ed381c
   languageName: node
   linkType: hard
 
-"@thi.ng/equiv@npm:^2.1.117":
-  version: 2.1.117
-  resolution: "@thi.ng/equiv@npm:2.1.117"
-  checksum: 10/5937b9f734c2bb94edbab2a63df6e38bd86faa9eb2540227341bb407a1be702d47d358d75b6c756f44d37281da4214f1d4cac65b90bc6bfbdf18ba4cfc0d990b
+"@thi.ng/equiv@npm:^2.1.118":
+  version: 2.1.118
+  resolution: "@thi.ng/equiv@npm:2.1.118"
+  checksum: 10/89f4387feb8587be9f523173809996f447052e91ef36403ae8c447559bba14247376aea3e959dad797f2fed38a45679b4c6037cfed25839a6c344db53103c7d5
   languageName: node
   linkType: hard
 
-"@thi.ng/errors@npm:^2.6.17":
-  version: 2.6.17
-  resolution: "@thi.ng/errors@npm:2.6.17"
-  checksum: 10/d070eb76e7a925147c321dc08f3477323a0b78f3d83b28aa3c290367d959282e7f64293a10dc49b2f5e18eaaa52e41590aa020b6031603057a32ef97edce7444
+"@thi.ng/errors@npm:^2.6.19":
+  version: 2.6.19
+  resolution: "@thi.ng/errors@npm:2.6.19"
+  checksum: 10/75b53828419dc7a1d176e8aef4ab88a2a24493c0894c9fd5f1e27024ab1fb13ea8e734c3178efaff4c3f32a4818c397658ad5cf24faedbf631a570538c3b9dba
   languageName: node
   linkType: hard
 
-"@thi.ng/paths@npm:^5.2.48":
-  version: 5.2.49
-  resolution: "@thi.ng/paths@npm:5.2.49"
+"@thi.ng/paths@npm:^5.2.51":
+  version: 5.2.51
+  resolution: "@thi.ng/paths@npm:5.2.51"
   dependencies:
-    "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/errors": "npm:^2.6.17"
-  checksum: 10/ac9cbae064d2084c5bc133f48599bf009f2b88a0ddff88cf594fb95ab5f49bb4e60e1f3156e329a47aebb68e3196aa095780a14e32b71f1024c208843c482e53
+    "@thi.ng/api": "npm:^8.12.29"
+    "@thi.ng/checks": "npm:^3.11.3"
+    "@thi.ng/errors": "npm:^2.6.19"
+  checksum: 10/ee254b6bfa9acbbab7546e4a191ea11d87eeb8f2fb2db2418312072e0dd641d492be20a1e3195614d3d99a86e45b5b9913b8ac5cb4996bab43231279180a635a
   languageName: node
   linkType: hard
 
