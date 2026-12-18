@@ -1363,7 +1363,7 @@ __metadata:
     linkedom: "npm:0.18.15"
     lit-html: "npm:3.3.3"
     open-props: "npm:1.7.23"
-    parse-duration: "npm:2.1.11"
+    parse-duration: "npm:2.2.0"
     postcss-jit-props: "npm:1.0.16"
     rxjs: "npm:7.8.2"
     shazamio-core: "npm:1.3.1"
@@ -6251,10 +6251,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"parse-duration@npm:2.1.11":
-  version: 2.1.11
-  resolution: "parse-duration@npm:2.1.11"
-  checksum: 10/3c798160456991479ca70c89871786b53edb948bc7995d715d1ac445e4b088df6e86c41dcde686069546bc70ded2a2bfc68d4b1d6365cac2fc8c7594cd03e994
+"parse-duration@npm:2.2.0":
+  version: 2.2.0
+  resolution: "parse-duration@npm:2.2.0"
+  checksum: 10/ee3aea6c8a0e1b9c7ea36188c49c3c02d3dde56fb2008c691049870f97619603ae26624dbf2ba865a9bc7e9ea9958fba1d19c49c357cbeaed58419a46f4f35a9
   languageName: node
   linkType: hard
 
